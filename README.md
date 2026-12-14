@@ -3,7 +3,7 @@
 > **AI Business Analyst, System Designer & AI-Powered Developer**  
 > Modern Swiss Editorial & Bento Studio personal portfolio built with pure static HTML5, CSS3, and Vanilla JavaScript (ES6+) — engineered for zero-dependency deployment on **GitHub Pages**.
 
-- **Live Portfolio:** `https://diepr33r.github.io/` *(update after enabling GitHub Pages)*
+- **Live Portfolio:** https://diepr33r.github.io/portfolio/
 - **Fiverr Profile:** https://www.fiverr.com/dieple24022
 - **GitHub:** https://github.com/diepr33r
 - **Contact:** `dle69669@gmail.com`
