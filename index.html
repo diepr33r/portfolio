@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diep Le (Lê Quang Điệp) — AI Business Analyst, System Designer & AI-Powered Developer. Scalable web applications, normalized databases, system architecture, and commercial AI product visuals.">
+  <meta name="author" content="Diep Le (Lê Quang Điệp)">
+  <meta name="theme-color" content="#FAFAFA">
+
+  <title>Diep Le — AI Business Analyst, System Designer &amp; Developer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Diep Le — AI Business Analyst, System Designer &amp; AI-Powered Developer">
+  <meta property="og:description" content="Bridging business requirements, structured system architecture, and AI workflows to build scalable web applications, normalized databases, and high-converting commercial product visuals.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Diep Le — AI Business Analyst, System Designer &amp; Developer Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Diep Le — AI Business Analyst, System Designer &amp; AI-Powered Developer">
+  <meta name="twitter:description" content="Bridging business requirements, structured system architecture, and AI workflows to build scalable web applications, normalized databases, and high-converting commercial product visuals.">
+  <meta name="twitter:image" content="assets/og-preview.png">
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('dieple_portfolio_theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono (Full Vietnamese support) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#mainContent" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Reading Progress Bar -->
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- =====================================================
+       TOP MINIMAL STICKY NAVBAR
+       ===================================================== -->
+  <header class="site-header" id="topHeader">
+    <div class="container header-inner">
+      <!-- Brand -->
+      <a href="#hero" class="brand-link" aria-label="Diep Le Home">
+        <span class="brand-mark font-heading" aria-hidden="true">DL</span>
+        <span class="brand-meta">
+          <span class="brand-name font-heading">Diep Le</span>
+          <span class="brand-sub font-mono" data-i18n="brand.sub">SYSTEMS &amp; AI STUDIO</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a>
+        <a href="#services" class="nav-link" data-section="services" data-i18n="nav.services">Services</a>
+        <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <!-- Right Actions: EN/VI + Light/Dark + Fiverr CTA + Mobile Toggle -->
+      <div class="header-actions">
+        <!-- Segmented EN / VI Toggle -->
+        <div class="lang-switch font-mono" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btnLangEN" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" id="btnLangVI" data-lang="vi" aria-pressed="false">VI</button>
+        </div>
+
+        <!-- Light / Dark Mode Toggle -->
+        <button type="button" class="icon-btn theme-btn" id="btnThemeToggle" aria-label="Switch to dark theme" aria-pressed="false" title="Toggle Light / Dark theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+
+        <!-- Primary Nav CTA -->
+        <a href="https://www.fiverr.com/dieple24022" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav-cta">
+          <span data-i18n="nav.hire">Hire on Fiverr</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/>
+            <path d="M7 7h10v10"/>
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" class="icon-btn mobile-menu-btn" id="btnMobileMenu" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/>
+            <path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#about" class="mobile-nav-link" data-section="about" data-i18n="nav.about">About</a>
+        <a href="#skills" class="mobile-nav-link" data-section="skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="mobile-nav-link" data-section="projects" data-i18n="nav.projects">Projects</a>
+        <a href="#services" class="mobile-nav-link" data-section="services" data-i18n="nav.services">Services</a>
+        <a href="#contact" class="mobile-nav-link" data-section="contact" data-i18n="nav.contact">Contact</a>
+        <div class="mobile-drawer-actions">
+          <a href="https://www.fiverr.com/dieple24022" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <span data-i18n="hero.ctaFiverr">Hire Me on Fiverr</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"/>
+              <path d="M7 7h10v10"/>
+            </svg>
+          </a>
+          <a href="https://github.com/diepr33r" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+            <span data-i18n="hero.ctaGithub">GitHub Profile</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================
+       MAIN CONTENT
+       ===================================================== -->
+  <main id="mainContent" class="site-main">
+
+    <!-- =====================================================
+         01 / HERO — EDITORIAL INTRO + INTERACTIVE BENTO 2x2
+         ===================================================== -->
+    <section id="hero" class="section-hero" data-section-id="hero">
+      <div class="container hero-grid">
+
+        <!-- Left Editorial Column -->
+        <div class="hero-editorial reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.availability">Available for Freelance &amp; IT Projects · HCMC, VN</span>
+          </div>
+
+          <p class="section-eyebrow font-mono" data-i18n="hero.eyebrow">01 / OVERVIEW</p>
+
+          <h1 class="hero-title font-heading">
+            Diep Le
+            <span class="hero-vn-name">(Lê Quang Điệp)</span>
+          </h1>
+
+          <p class="hero-headline font-heading" data-i18n="hero.headline">
+            AI Business Analyst, System Designer &amp; AI-Powered Developer
+          </p>
+
+          <p class="hero-tagline" data-i18n="hero.tagline">
+            Bridging business requirements, structured system architecture, and AI workflows to build scalable web applications, normalized databases, and high-converting commercial product visuals.
+          </p>
+
+          <!-- CTA Group -->
+          <div class="hero-cta-group">
+            <a href="https://www.fiverr.com/dieple24022" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              <span data-i18n="hero.ctaFiverr">Hire Me on Fiverr</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"/>
+                <path d="M7 7h10v10"/>
+              </svg>
+            </a>
+            <a href="https://github.com/diepr33r" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-lg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span data-i18n="hero.ctaGithub">GitHub Profile</span>
+            </a>
+            <a href="#projects" class="btn btn-outline btn-lg">
+              <span data-i18n="hero.ctaProjects">View Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"/>
+                <path d="m19 12-7 7-7-7"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- 3-Metric Studio Strip -->
+          <div class="hero-metrics-strip">
+            <div class="metric-item">
+              <span class="metric-label font-mono" data-i18n="hero.metric1Label">INSTITUTION</span>
+              <span class="metric-value" data-i18n="hero.metric1Val">Saigon Univ (2024–2028)</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label font-mono" data-i18n="hero.metric2Label">CORE FOCUS</span>
+              <span class="metric-value" data-i18n="hero.metric2Val">Systems · Full-Stack · AI</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label font-mono" data-i18n="hero.metric3Label">FEATURED WORKS</span>
+              <span class="metric-value" data-i18n="hero.metric3Val">05 Verified Builds</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Capability Bento Grid (2x2) + Active Preview Bar -->
+        <div class="hero-bento-shell bento-card reveal" data-delay="90">
+          <div class="bento-shell-header">
+            <span class="card-kicker font-mono" data-i18n="bento.kicker">CAPABILITY MATRIX // INTERACTIVE</span>
+            <span class="bento-index-pill font-mono" id="bentoActiveIndex">01 / 04</span>
+          </div>
+
+          <div class="hero-bento-grid" role="tablist" aria-label="Core capability selector">
+            <!-- Tile 01: System & DB -->
+            <button type="button" class="bento-tile is-active" data-bento-key="analysis" role="tab" aria-selected="true">
+              <div class="bento-tile-top">
+                <span class="bento-tile-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                  </svg>
+                </span>
+                <span class="bento-tile-num font-mono">01</span>
+              </div>
+              <span class="bento-tile-title font-heading" data-i18n="bento.analysisShort">System &amp; DB</span>
+              <span class="bento-tile-sub font-mono" data-i18n="bento.analysisSub">ERD · DFD · UML · SQL</span>
+            </button>
+
+            <!-- Tile 02: Full-Stack & Desktop -->
+            <button type="button" class="bento-tile" data-bento-key="fullstack" role="tab" aria-selected="false">
+              <div class="bento-tile-top">
+                <span class="bento-tile-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6"/>
+                    <polyline points="8 6 2 12 8 18"/>
+                  </svg>
+                </span>
+                <span class="bento-tile-num font-mono">02</span>
+              </div>
+              <span class="bento-tile-title font-heading" data-i18n="bento.fullstackShort">Full-Stack &amp; Desktop</span>
+              <span class="bento-tile-sub font-mono" data-i18n="bento.fullstackSub">NestJS · Next.js · JavaFX</span>
+            </button>
+
+            <!-- Tile 03: AI Product Visuals -->
+            <button type="button" class="bento-tile" data-bento-key="ai" role="tab" aria-selected="false">
+              <div class="bento-tile-top">
+                <span class="bento-tile-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <circle cx="9" cy="9" r="2"/>
+                    <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+                  </svg>
+                </span>
+                <span class="bento-tile-num font-mono">03</span>
+              </div>
+              <span class="bento-tile-title font-heading" data-i18n="bento.aiShort">AI Product Visuals</span>
+              <span class="bento-tile-sub font-mono" data-i18n="bento.aiSub">Studio Scenes · Mockups</span>
+            </button>
+
+            <!-- Tile 04: Automation & Plugins -->
+            <button type="button" class="bento-tile" data-bento-key="automation" role="tab" aria-selected="false">
+              <div class="bento-tile-top">
+                <span class="bento-tile-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  </svg>
+                </span>
+                <span class="bento-tile-num font-mono">04</span>
+              </div>
+              <span class="bento-tile-title font-heading" data-i18n="bento.automationShort">Automation &amp; Plugins</span>
+              <span class="bento-tile-sub font-mono" data-i18n="bento.automationSub">Python · Figma Plugin API</span>
+            </button>
+          </div>
+
+          <!-- Active Preview Bar -->
+          <div class="bento-preview-bar" id="bentoPreviewBar" role="tabpanel" aria-live="polite">
+            <div class="bento-preview-head">
+              <h2 class="bento-preview-title font-heading" id="bentoPreviewTitle">System Analysis &amp; Database</h2>
+              <span class="bento-deliverable-pill font-mono" id="bentoPreviewDeliverable">3NF Schema &amp; ERD/DFD</span>
+            </div>
+            <p class="bento-preview-desc" id="bentoPreviewDesc">
+              Turning complex business workflows into normalized PostgreSQL/MySQL schemas, ERD/DFD/UML specs, and clean API contracts.
+            </p>
+            <div class="bento-preview-foot">
+              <a href="#projects" class="bento-jump-link" id="bentoPreviewLink">
+                <span id="bentoPreviewCta">Explore matching projects</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/>
+                  <path d="m12 5 7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         02 / ABOUT — EDITORIAL BIO + FACT SHEET BENTO
+         ===================================================== -->
+    <section id="about" class="section-block" data-section-id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow font-mono" data-i18n="about.eyebrow">02 / ABOUT</span>
+          <h2 class="section-title font-heading" data-i18n="about.title">About Me</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">
+            Combining structured software engineering discipline with creative AI production.
+          </p>
+        </div>
+
+        <div class="about-bento-grid">
+          <!-- Left: Narrative + Portrait + 3 Pillars -->
+          <article class="bento-card about-bio-card reveal">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono" data-i18n="about.bioKicker">PROFILE BRIEF</span>
+              <span class="mono-pill font-mono">SGU · 2024–2028</span>
+            </div>
+
+            <div class="about-identity">
+              <div class="about-avatar-box font-heading" data-asset-slot="avatar">
+                <span class="about-avatar-frame">
+                  <span class="about-avatar-fallback" aria-hidden="true">DL</span>
+                </span>
+                <span class="about-avatar-status" title="Available on Fiverr" aria-hidden="true"></span>
+              </div>
+              <div>
+                <h3 class="about-name font-heading">Diep Le <span class="about-vn-inline">(Lê Quang Điệp)</span></h3>
+                <p class="about-role font-mono" data-i18n="about.roleShort">AI Business Analyst · System Designer · Developer</p>
+              </div>
+            </div>
+
+            <p class="about-description" data-i18n="about.description">
+              20-year-old Information Technology student at Saigon University (Cohort 2024–2028), specializing in System Analysis (ERD, DFD, UML, API Contracts), Full-Stack Web Development, and AI-assisted digital production. Experienced in turning complex operational workflows into clean software architectures and polished visual assets for businesses and online stores.
+            </p>
+
+            <blockquote class="editorial-note" data-i18n="about.note">
+              Every business problem starts with clean data modeling, clear API boundaries, and user-ready execution.
+            </blockquote>
+
+            <div class="about-pillars">
+              <div class="pillar-card">
+                <span class="pillar-num font-mono">01</span>
+                <div>
+                  <h4 class="font-heading" data-i18n="about.hl1Title">Structured System Blueprinting</h4>
+                  <p data-i18n="about.hl1Desc">Translating ambiguous workflows into normalized databases, ERD/DFD/UML specs, and solid API contracts.</p>
+                </div>
+              </div>
+              <div class="pillar-card">
+                <span class="pillar-num font-mono">02</span>
+                <div>
+                  <h4 class="font-heading" data-i18n="about.hl2Title">End-to-End Engineering</h4>
+                  <p data-i18n="about.hl2Desc">Building reliable backend concurrency logic, web dashboards, desktop apps, and Figma developer plugins.</p>
+                </div>
+              </div>
+              <div class="pillar-card">
+                <span class="pillar-num font-mono">03</span>
+                <div>
+                  <h4 class="font-heading" data-i18n="about.hl3Title">AI-Powered Commercial Visuals</h4>
+                  <p data-i18n="about.hl3Desc">Producing studio-grade e-commerce mockups, lighting composites, and automated creative workflows.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right: Personal Fact Sheet -->
+          <aside class="bento-card about-facts-card reveal" data-delay="90">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono" data-i18n="about.factsKicker">FACT SHEET</span>
+              <span class="status-inline font-mono" data-i18n="spec.statusBadge">OPEN</span>
+            </div>
+
+            <dl class="fact-list">
+              <div class="fact-row">
+                <dt class="font-mono" data-i18n="spec.nameLabel">FULL NAME</dt>
+                <dd>Diep Le (Lê Quang Điệp)</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="font-mono" data-i18n="spec.ageLabel">AGE / COHORT</dt>
+                <dd data-i18n="spec.ageVal">20 · Cohort 2024–2028</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="font-mono" data-i18n="spec.uniLabel">UNIVERSITY</dt>
+                <dd data-i18n="spec.uniVal">Saigon University (IT)</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="font-mono" data-i18n="spec.locLabel">BASE LOCATION</dt>
+                <dd data-i18n="spec.locVal">Ho Chi Minh City, Vietnam</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="font-mono" data-i18n="spec.langLabel">WORKING LANGUAGES</dt>
+                <dd data-i18n="spec.langVal">English &amp; Vietnamese</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="font-mono" data-i18n="spec.statusLabel">FREELANCE STATUS</dt>
+                <dd class="fact-emerald" data-i18n="spec.statusVal">Open on Fiverr</dd>
+              </div>
+            </dl>
+
+            <div class="fact-actions">
+              <a href="https://www.fiverr.com/dieple24022" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+                <span data-i18n="about.ctaFiverr">View Fiverr Profile</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"/>
+                  <path d="M7 7h10v10"/>
+                </svg>
+              </a>
+              <a href="https://github.com/diepr33r" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
+                <span data-i18n="about.ctaGithub">Explore GitHub Repositories</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"/>
+                  <path d="M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         03 / SKILLS — 3-COLUMN STUDIO CAPABILITY CARDS
+         ===================================================== -->
+    <section id="skills" class="section-block" data-section-id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow font-mono" data-i18n="skills.eyebrow">03 / SKILLS</span>
+          <h2 class="section-title font-heading" data-i18n="skills.title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">
+            Structured across system analysis, full-stack engineering, and AI-assisted visual production.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: System Analysis & Database -->
+          <article class="bento-card skill-card reveal">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono">01 / ARCHITECTURE</span>
+              <span class="mono-pill font-mono">07</span>
+            </div>
+            <div class="skill-card-head">
+              <div class="studio-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                </svg>
+              </div>
+              <h3 class="card-title font-heading" data-i18n="skills.cat1Title">System Analysis &amp; Database</h3>
+            </div>
+            <p class="card-desc" data-i18n="skills.cat1Desc">
+              Turning business logic into clean, normalized relational schemas, formal diagrams, and well-defined API specifications.
+            </p>
+            <div class="chip-group">
+              <span class="tech-chip font-mono">Relational Database Design</span>
+              <span class="tech-chip font-mono">Normalization</span>
+              <span class="tech-chip font-mono">ERD</span>
+              <span class="tech-chip font-mono">DFD</span>
+              <span class="tech-chip font-mono">UML</span>
+              <span class="tech-chip font-mono">API Contract Design</span>
+              <span class="tech-chip font-mono">SQL (PostgreSQL, MySQL)</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Software & Web Development -->
+          <article class="bento-card skill-card reveal" data-delay="80">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono">02 / ENGINEERING</span>
+              <span class="mono-pill font-mono">10</span>
+            </div>
+            <div class="skill-card-head">
+              <div class="studio-icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                  <line x1="14" y1="4" x2="10" y2="20"/>
+                </svg>
+              </div>
+              <h3 class="card-title font-heading" data-i18n="skills.cat2Title">Software &amp; Web Development</h3>
+            </div>
+            <p class="card-desc" data-i18n="skills.cat2Desc">
+              Full-stack web platforms, transactional backends, desktop retail software, and containerized workflows.
+            </p>
+            <div class="chip-group">
+              <span class="tech-chip font-mono">JavaScript / TypeScript</span>
+              <span class="tech-chip font-mono">Next.js</span>
+              <span class="tech-chip font-mono">NestJS</span>
+              <span class="tech-chip font-mono">Prisma</span>
+              <span class="tech-chip font-mono">Python</span>
+              <span class="tech-chip font-mono">Java (OOP, JavaFX)</span>
+              <span class="tech-chip font-mono">C / C++</span>
+              <span class="tech-chip font-mono">REST APIs</span>
+              <span class="tech-chip font-mono">Docker</span>
+              <span class="tech-chip font-mono">Git / GitHub</span>
+            </div>
+          </article>
+
+          <!-- Card 3: AI & Visual Creation -->
+          <article class="bento-card skill-card reveal" data-delay="160">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono">03 / AI &amp; STUDIO</span>
+              <span class="mono-pill font-mono">04</span>
+            </div>
+            <div class="skill-card-head">
+              <div class="studio-icon-box studio-icon-accent" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/>
+                </svg>
+              </div>
+              <h3 class="card-title font-heading" data-i18n="skills.cat3Title">AI &amp; Visual Creation</h3>
+            </div>
+            <p class="card-desc" data-i18n="skills.cat3Desc">
+              Commercial product photography, AI creative automation, and custom Figma UI plugins connecting design to code.
+            </p>
+            <div class="chip-group">
+              <span class="tech-chip font-mono">AI Product Photography &amp; Studio Mockups</span>
+              <span class="tech-chip font-mono">Prompt Engineering</span>
+              <span class="tech-chip font-mono">Workflow Automation</span>
+              <span class="tech-chip font-mono">Figma UI &amp; Custom Plugin Development</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         04 / SELECTED WORK — FILTERABLE BENTO + BLUEPRINTS + B/A
+         ===================================================== -->
+    <section id="projects" class="section-block" data-section-id="projects">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-eyebrow font-mono" data-i18n="projects.eyebrow">04 / SELECTED WORK</span>
+            <h2 class="section-title font-heading" data-i18n="projects.title">Featured Projects</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">
+              Selected system architectures, full-stack builds, desktop tools, and AI visual packs.
+            </p>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="filter-bar font-mono" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">
+              <span data-i18n="projects.filterAll">All</span>
+              <span class="filter-count">05</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="software" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterSoftware">Software &amp; Systems</span>
+              <span class="filter-count">04</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="ai" role="tab" aria-selected="false">
+              <span data-i18n="projects.filterAI">AI &amp; Visuals</span>
+              <span class="filter-count">01</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" data-active-filter="all">
+
+          <!-- PROJECT 01: BrewLite -->
+          <article class="bento-card project-card reveal" data-category="software" data-project-id="brewlite">
+            <div class="project-visual" data-project-thumb="brewlite">
+              <svg class="blueprint-svg" viewBox="0 0 360 160" aria-hidden="true">
+                <rect width="360" height="160" class="bp-bg"/>
+                <g class="bp-grid">
+                  <line x1="0" y1="40" x2="360" y2="40"/>
+                  <line x1="0" y1="80" x2="360" y2="80"/>
+                  <line x1="0" y1="120" x2="360" y2="120"/>
+                  <line x1="90" y1="0" x2="90" y2="160"/>
+                  <line x1="180" y1="0" x2="180" y2="160"/>
+                  <line x1="270" y1="0" x2="270" y2="160"/>
+                </g>
+                <text x="18" y="24" class="bp-kicker">STATE MACHINE // OPTIMISTIC LOCK</text>
+                <rect x="18" y="54" width="64" height="34" rx="6" class="bp-node"/>
+                <text x="50" y="75" text-anchor="middle" class="bp-txt">PENDING</text>
+                <line x1="82" y1="71" x2="110" y2="71" class="bp-edge"/>
+                <rect x="110" y="54" width="66" height="34" rx="6" class="bp-node bp-node-accent"/>
+                <text x="143" y="75" text-anchor="middle" class="bp-txt bp-txt-accent">LOCKED</text>
+                <line x1="176" y1="71" x2="204" y2="71" class="bp-edge"/>
+                <rect x="204" y="54" width="64" height="34" rx="6" class="bp-node"/>
+                <text x="236" y="75" text-anchor="middle" class="bp-txt">BREWING</text>
+                <line x1="268" y1="71" x2="294" y2="71" class="bp-edge"/>
+                <rect x="294" y="54" width="48" height="34" rx="6" class="bp-node bp-node-emerald"/>
+                <text x="318" y="75" text-anchor="middle" class="bp-txt bp-txt-emerald">DONE</text>
+                <path d="M143 88 L143 124 L224 124" class="bp-edge-dash"/>
+                <rect x="224" y="110" width="118" height="28" rx="5" class="bp-node-subtle"/>
+                <text x="283" y="128" text-anchor="middle" class="bp-txt-sm">BOM DEDUCTION v+1</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="card-top-row">
+                <span class="card-kicker font-mono">01 / FULL-STACK</span>
+                <span class="project-cat-tag project-cat-inline font-mono" data-i18n="projects.catSoftware">Software &amp; Systems</span>
+              </div>
+              <h3 class="project-title font-heading" data-i18n="proj.brewlite.title">
+                BrewLite — Cashless Coffee Ordering &amp; Inventory System
+              </h3>
+              <p class="project-desc" data-i18n="proj.brewlite.desc">
+                Engineered Orders and Inventory modules featuring an Order State Machine, Optimistic Locking for concurrency control, and automated ingredient-level recipe deduction.
+              </p>
+              <div class="chip-group">
+                <span class="tech-chip font-mono">NestJS</span>
+                <span class="tech-chip font-mono">Prisma</span>
+                <span class="tech-chip font-mono">PostgreSQL</span>
+                <span class="tech-chip font-mono">Next.js</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn-inspect font-mono" data-open-project="brewlite">
+                  <span data-i18n="projects.inspect">Inspect Architecture</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: JavaFX-to-Figma & LaptopShop -->
+          <article class="bento-card project-card reveal" data-delay="70" data-category="software" data-project-id="javafx-figma">
+            <div class="project-visual" data-project-thumb="javafx-figma">
+              <svg class="blueprint-svg" viewBox="0 0 360 160" aria-hidden="true">
+                <rect width="360" height="160" class="bp-bg"/>
+                <g class="bp-grid">
+                  <line x1="0" y1="40" x2="360" y2="40"/>
+                  <line x1="0" y1="80" x2="360" y2="80"/>
+                  <line x1="0" y1="120" x2="360" y2="120"/>
+                  <line x1="90" y1="0" x2="90" y2="160"/>
+                  <line x1="180" y1="0" x2="180" y2="160"/>
+                  <line x1="270" y1="0" x2="270" y2="160"/>
+                </g>
+                <text x="18" y="24" class="bp-kicker">UI EXPORTER // JAVAFX TO FIGMA</text>
+                <rect x="20" y="42" width="118" height="92" rx="7" class="bp-node"/>
+                <text x="32" y="61" class="bp-txt">JavaFX Scene</text>
+                <rect x="32" y="70" width="94" height="16" rx="3" class="bp-node-subtle"/>
+                <rect x="32" y="92" width="44" height="30" rx="3" class="bp-node-subtle"/>
+                <rect x="82" y="92" width="44" height="30" rx="3" class="bp-node-subtle"/>
+                <line x1="144" y1="88" x2="208" y2="88" class="bp-edge-accent"/>
+                <polyline points="202,82 210,88 202,94" fill="none" class="bp-edge-accent"/>
+                <text x="177" y="78" text-anchor="middle" class="bp-txt-sm bp-txt-accent">JSON AST</text>
+                <rect x="218" y="42" width="122" height="92" rx="7" class="bp-node bp-node-accent"/>
+                <text x="230" y="61" class="bp-txt bp-txt-accent">Figma Frame</text>
+                <rect x="230" y="70" width="98" height="16" rx="3" class="bp-node-subtle"/>
+                <rect x="230" y="92" width="46" height="30" rx="3" class="bp-node"/>
+                <rect x="282" y="92" width="46" height="30" rx="3" class="bp-node"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="card-top-row">
+                <span class="card-kicker font-mono">02 / DESKTOP + PLUGIN</span>
+                <span class="project-cat-tag project-cat-inline font-mono" data-i18n="projects.catSoftware">Software &amp; Systems</span>
+              </div>
+              <h3 class="project-title font-heading" data-i18n="proj.javafx.title">
+                JavaFX-to-Figma View Exporter &amp; LaptopShop Desktop App
+              </h3>
+              <p class="project-desc" data-i18n="proj.javafx.desc">
+                Built a desktop retail management application alongside a custom JavaScript Figma plugin that converts Swing/JavaFX UI views directly into editable Figma design layers.
+              </p>
+              <div class="chip-group">
+                <span class="tech-chip font-mono">Java</span>
+                <span class="tech-chip font-mono">JavaFX</span>
+                <span class="tech-chip font-mono">JavaScript</span>
+                <span class="tech-chip font-mono">Figma Plugin API</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn-inspect font-mono" data-open-project="javafx-figma">
+                  <span data-i18n="projects.inspect">Inspect Architecture</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: Electronics E-Commerce -->
+          <article class="bento-card project-card reveal" data-delay="140" data-category="software" data-project-id="electronics-web">
+            <div class="project-visual" data-project-thumb="electronics-web">
+              <svg class="blueprint-svg" viewBox="0 0 360 160" aria-hidden="true">
+                <rect width="360" height="160" class="bp-bg"/>
+                <g class="bp-grid">
+                  <line x1="0" y1="40" x2="360" y2="40"/>
+                  <line x1="0" y1="80" x2="360" y2="80"/>
+                  <line x1="0" y1="120" x2="360" y2="120"/>
+                  <line x1="90" y1="0" x2="90" y2="160"/>
+                  <line x1="180" y1="0" x2="180" y2="160"/>
+                  <line x1="270" y1="0" x2="270" y2="160"/>
+                </g>
+                <text x="18" y="24" class="bp-kicker">E-COMMERCE // CATALOG &amp; RECEIPTS</text>
+                <rect x="20" y="42" width="150" height="94" rx="7" class="bp-node"/>
+                <text x="32" y="61" class="bp-txt">STOREFRONT</text>
+                <rect x="32" y="72" width="38" height="50" rx="4" class="bp-node-subtle"/>
+                <rect x="76" y="72" width="38" height="50" rx="4" class="bp-node-subtle"/>
+                <rect x="120" y="72" width="38" height="50" rx="4" class="bp-node-subtle"/>
+                <rect x="190" y="42" width="150" height="94" rx="7" class="bp-node bp-node-accent"/>
+                <text x="202" y="61" class="bp-txt bp-txt-accent">ADMIN DASHBOARD</text>
+                <line x1="202" y1="78" x2="324" y2="78" class="bp-edge-dash"/>
+                <line x1="202" y1="96" x2="306" y2="96" class="bp-edge"/>
+                <line x1="202" y1="114" x2="290" y2="114" class="bp-edge"/>
+                <circle cx="318" cy="114" r="6" class="bp-dot-emerald"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="card-top-row">
+                <span class="card-kicker font-mono">03 / WEB APP</span>
+                <span class="project-cat-tag project-cat-inline font-mono" data-i18n="projects.catSoftware">Software &amp; Systems</span>
+              </div>
+              <h3 class="project-title font-heading" data-i18n="proj.electronics.title">
+                Electronics E-Commerce &amp; Receipt Management Web App
+              </h3>
+              <p class="project-desc" data-i18n="proj.electronics.desc">
+                Developed an online electronics storefront paired with an administrative dashboard for product catalog, inventory, and receipt tracking.
+              </p>
+              <div class="chip-group">
+                <span class="tech-chip font-mono">HTML5</span>
+                <span class="tech-chip font-mono">CSS3</span>
+                <span class="tech-chip font-mono">JavaScript</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn-inspect font-mono" data-open-project="electronics-web">
+                  <span data-i18n="projects.inspect">Inspect Architecture</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 04: Milk Tea System Architecture -->
+          <article class="bento-card project-card reveal" data-category="software" data-project-id="milktea-db">
+            <div class="project-visual" data-project-thumb="milktea-db">
+              <svg class="blueprint-svg" viewBox="0 0 360 160" aria-hidden="true">
+                <rect width="360" height="160" class="bp-bg"/>
+                <g class="bp-grid">
+                  <line x1="0" y1="40" x2="360" y2="40"/>
+                  <line x1="0" y1="80" x2="360" y2="80"/>
+                  <line x1="0" y1="120" x2="360" y2="120"/>
+                  <line x1="90" y1="0" x2="90" y2="160"/>
+                  <line x1="180" y1="0" x2="180" y2="160"/>
+                  <line x1="270" y1="0" x2="270" y2="160"/>
+                </g>
+                <text x="18" y="24" class="bp-kicker">RELATIONAL SCHEMA // 3NF NORMALIZED</text>
+                <rect x="20" y="46" width="84" height="82" rx="6" class="bp-node"/>
+                <text x="62" y="65" text-anchor="middle" class="bp-txt">ORDERS</text>
+                <line x1="20" y1="74" x2="104" y2="74" class="bp-edge"/>
+                <text x="30" y="92" class="bp-txt-sm">PK order_id</text>
+                <text x="30" y="110" class="bp-txt-sm">FK staff_id</text>
+
+                <rect x="138" y="46" width="84" height="82" rx="6" class="bp-node bp-node-accent"/>
+                <text x="180" y="65" text-anchor="middle" class="bp-txt bp-txt-accent">ORDER_ITEM</text>
+                <line x1="138" y1="74" x2="222" y2="74" class="bp-edge-accent"/>
+                <text x="148" y="92" class="bp-txt-sm">FK order_id</text>
+                <text x="148" y="110" class="bp-txt-sm">FK item_id</text>
+
+                <rect x="256" y="46" width="84" height="82" rx="6" class="bp-node bp-node-emerald"/>
+                <text x="298" y="65" text-anchor="middle" class="bp-txt bp-txt-emerald">INVENTORY</text>
+                <line x1="256" y1="74" x2="340" y2="74" class="bp-edge"/>
+                <text x="266" y="92" class="bp-txt-sm">PK sku_id</text>
+                <text x="266" y="110" class="bp-txt-sm">qty_stock</text>
+
+                <line x1="104" y1="88" x2="138" y2="88" class="bp-edge"/>
+                <line x1="222" y1="88" x2="256" y2="88" class="bp-edge"/>
+                <text x="121" y="81" text-anchor="middle" class="bp-txt-sm">1:N</text>
+                <text x="239" y="81" text-anchor="middle" class="bp-txt-sm">N:1</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="card-top-row">
+                <span class="card-kicker font-mono">04 / SYSTEM ANALYSIS</span>
+                <span class="project-cat-tag project-cat-inline font-mono" data-i18n="projects.catSoftware">Software &amp; Systems</span>
+              </div>
+              <h3 class="project-title font-heading" data-i18n="proj.milktea.title">
+                Milk Tea Shop System Architecture &amp; Database Modeling
+              </h3>
+              <p class="project-desc" data-i18n="proj.milktea.desc">
+                Designed end-to-end system analysis diagrams and a fully normalized relational database schema for point-of-sale and inventory workflows.
+              </p>
+              <div class="chip-group">
+                <span class="tech-chip font-mono">DFD</span>
+                <span class="tech-chip font-mono">ERD</span>
+                <span class="tech-chip font-mono">Relational Schema</span>
+                <span class="tech-chip font-mono">SQL</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn-inspect font-mono" data-open-project="milktea-db">
+                  <span data-i18n="projects.inspect">Inspect Architecture</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 05: AI Commercial Product Visuals (Featured 2-Column Spotlight + Before/After Slider) -->
+          <article class="bento-card project-card project-card-featured reveal" data-delay="70" data-category="ai" data-project-id="ai-visuals">
+            <div class="project-visual project-visual-compare">
+              <div class="ba-compare-stage" id="baCompareStage" style="--split: 52%;">
+                <!-- AFTER LAYER (Studio Lighting Scene + optional real image via PORTFOLIO_ASSETS) -->
+                <div class="ba-layer ba-layer-after" data-ba-slot="after">
+                  <svg class="ba-fallback-svg" viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <defs>
+                      <radialGradient id="studioKeyLight" cx="56%" cy="42%" r="52%">
+                        <stop offset="0%" stop-color="rgba(37, 99, 235, 0.24)"/>
+                        <stop offset="58%" stop-color="rgba(37, 99, 235, 0.06)"/>
+                        <stop offset="100%" stop-color="rgba(37, 99, 235, 0)"/>
+                      </radialGradient>
+                    </defs>
+                    <rect width="480" height="320" class="bp-after-bg"/>
+                    <rect width="480" height="320" fill="url(#studioKeyLight)"/>
+                    <g transform="translate(0, -14)">
+                      <circle cx="240" cy="148" r="88" fill="none" class="bp-edge-dash"/>
+                      <!-- Studio Pedestal -->
+                      <ellipse cx="240" cy="242" rx="124" ry="20" class="bp-node bp-node-accent"/>
+                      <ellipse cx="240" cy="240" rx="68" ry="9" class="bp-after-sheen"/>
+                      <!-- Sculpted Studio Audio Product -->
+                      <path d="M166 172 C166 100, 314 100, 314 172" fill="none" class="bp-product-band-after" stroke-width="15" stroke-linecap="round"/>
+                      <rect x="148" y="160" width="38" height="68" rx="16" class="bp-product-cup-after"/>
+                      <rect x="157" y="173" width="14" height="42" rx="7" class="bp-product-pad-after"/>
+                      <rect x="294" y="160" width="38" height="68" rx="16" class="bp-product-cup-after"/>
+                      <rect x="309" y="173" width="14" height="42" rx="7" class="bp-product-pad-after"/>
+                    </g>
+                  </svg>
+                </div>
+
+                <!-- BEFORE LAYER (Clipped left: Raw Wireframe / Flat Input + optional real image via PORTFOLIO_ASSETS) -->
+                <div class="ba-layer ba-layer-before" data-ba-slot="before">
+                  <svg class="ba-fallback-svg" viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <rect width="480" height="320" class="bp-before-bg"/>
+                    <g class="bp-grid">
+                      <line x1="0" y1="80" x2="480" y2="80"/>
+                      <line x1="0" y1="160" x2="480" y2="160"/>
+                      <line x1="0" y1="240" x2="480" y2="240"/>
+                      <line x1="120" y1="0" x2="120" y2="320"/>
+                      <line x1="240" y1="0" x2="240" y2="320"/>
+                      <line x1="360" y1="0" x2="360" y2="320"/>
+                    </g>
+                    <g transform="translate(0, -14)">
+                      <ellipse cx="240" cy="242" rx="110" ry="17" class="bp-before-shadow"/>
+                      <path d="M166 172 C166 100, 314 100, 314 172" fill="none" class="bp-product-band-before" stroke-width="15" stroke-linecap="round"/>
+                      <rect x="148" y="160" width="38" height="68" rx="16" class="bp-product-cup-before"/>
+                      <rect x="157" y="173" width="14" height="42" rx="7" class="bp-product-pad-before"/>
+                      <rect x="294" y="160" width="38" height="68" rx="16" class="bp-product-cup-before"/>
+                      <rect x="309" y="173" width="14" height="42" rx="7" class="bp-product-pad-before"/>
+                    </g>
+                  </svg>
+                </div>
+
+                <!-- Vertical Divider & Handle -->
+                <div class="ba-divider" aria-hidden="true">
+                  <span class="ba-handle">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m8 7-5 5 5 5"/>
+                      <path d="m16 7 5 5-5 5"/>
+                    </svg>
+                  </span>
+                </div>
+
+                <!-- Corner Labels & Hint -->
+                <span class="ba-label ba-label-before font-mono" data-i18n="projects.beforeLabel">BEFORE / RAW</span>
+                <span class="ba-label ba-label-after font-mono" data-i18n="projects.afterLabel">AFTER / AI STUDIO</span>
+                <span class="ba-drag-hint font-mono" data-i18n="projects.dragHint">Drag to compare</span>
+
+                <!-- Accessible Range Input -->
+                <input
+                  type="range"
+                  min="10"
+                  max="90"
+                  value="52"
+                  class="ba-range-input"
+                  id="aiBeforeAfterRange"
+                  aria-label="Compare before raw product photo and after AI studio visual"
+                >
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="card-top-row">
+                <span class="card-kicker font-mono">05 / AI PRODUCTION</span>
+                <span class="featured-badge font-mono" data-i18n="projects.featuredBadge">Featured Showcase</span>
+              </div>
+              <div class="featured-cat-row">
+                <span class="project-cat-tag project-cat-inline font-mono" data-i18n="projects.catAI">AI &amp; Visuals</span>
+              </div>
+              <h3 class="project-title font-heading" data-i18n="proj.aivisuals.title">
+                AI Commercial Product Visuals &amp; E-Commerce Mockups
+              </h3>
+              <p class="project-desc" data-i18n="proj.aivisuals.desc">
+                Produced high-converting studio and lifestyle product photography and social media visual packs for consumer audio and retail brands.
+              </p>
+              <div class="chip-group">
+                <span class="tech-chip font-mono">AI Image Generation</span>
+                <span class="tech-chip font-mono">Studio Lighting Compositing</span>
+                <span class="tech-chip font-mono">Prompt Engineering</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="btn-inspect font-mono" data-open-project="ai-visuals">
+                  <span data-i18n="projects.inspect">Inspect Architecture</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         05 / SERVICES — SAAS-STYLE FIVERR PACKAGES
+         ===================================================== -->
+    <section id="services" class="section-block" data-section-id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow font-mono" data-i18n="services.eyebrow">05 / SERVICES</span>
+          <h2 class="section-title font-heading" data-i18n="services.title">Freelance Services</h2>
+          <p class="section-subtitle" data-i18n="services.subtitle">
+            Structured deliverables tailored for e-commerce brands, startups, and technical teams via Fiverr.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01 (Featured / Most Popular) -->
+          <article class="bento-card service-card service-card-featured reveal">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono">SERVICE 01</span>
+              <span class="popular-badge font-mono" data-i18n="services.popularBadge">Most Popular</span>
+            </div>
+            <div class="studio-icon-box studio-icon-accent" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="9" cy="9" r="2"/>
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+              </svg>
+            </div>
+            <h3 class="service-title font-heading" data-i18n="services.s1Title">AI Product Visuals &amp; Mockups</h3>
+            <p class="service-desc" data-i18n="services.s1Desc">
+              Studio-grade product scenes, background replacement, and ad creatives for e-commerce stores.
+            </p>
+            <div class="service-meta-strip">
+              <div class="service-meta-cell">
+                <span class="meta-label font-mono" data-i18n="services.metaDeliveryLabel">DELIVERY</span>
+                <span class="meta-val font-mono" data-i18n="services.s1Delivery">24–48 Hours</span>
+              </div>
+              <div class="service-meta-cell">
+                <span class="meta-label font-mono" data-i18n="services.metaScopeLabel">SCOPE</span>
+                <span class="meta-val font-mono" data-i18n="services.s1Scope">Commercial License</span>
+              </div>
+            </div>
+            <ul class="service-bullets">
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s1b1">Studio &amp; lifestyle scene compositing</span>
+              </li>
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s1b2">Consistent lighting &amp; realistic shadows</span>
+              </li>
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s1b3">Ready-to-run e-commerce &amp; social ad packs</span>
+              </li>
+            </ul>
+            <a href="https://www.fiverr.com/dieple24022" data-gig="ai-visuals" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full service-cta">
+              <span data-i18n="services.orderCta">Order on Fiverr</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"/>
+                <path d="M7 7h10v10"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="bento-card service-card reveal" data-delay="80">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono">SERVICE 02</span>
+              <span class="mono-pill font-mono">FIVERR GIG</span>
+            </div>
+            <div class="studio-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+              </svg>
+            </div>
+            <h3 class="service-title font-heading" data-i18n="services.s2Title">Database Design (ERD &amp; SQL) &amp; System Analysis</h3>
+            <p class="service-desc" data-i18n="services.s2Desc">
+              Normalized schemas, ERD/DFD/UML documentation, and optimized SQL queries.
+            </p>
+            <div class="service-meta-strip">
+              <div class="service-meta-cell">
+                <span class="meta-label font-mono" data-i18n="services.metaDeliveryLabel">DELIVERY</span>
+                <span class="meta-val font-mono" data-i18n="services.s2Delivery">2–4 Days</span>
+              </div>
+              <div class="service-meta-cell">
+                <span class="meta-label font-mono" data-i18n="services.metaScopeLabel">SCOPE</span>
+                <span class="meta-val font-mono" data-i18n="services.s2Scope">3NF + SQL DDL</span>
+              </div>
+            </div>
+            <ul class="service-bullets">
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s2b1">3NF / BCNF Relational Schema design</span>
+              </li>
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s2b2">Complete ERD, DFD, UML &amp; API Specs</span>
+              </li>
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s2b3">PostgreSQL / MySQL DDL &amp; query tuning</span>
+              </li>
+            </ul>
+            <a href="https://www.fiverr.com/dieple24022" data-gig="database-ba" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-full service-cta">
+              <span data-i18n="services.orderCta">Order on Fiverr</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"/>
+                <path d="M7 7h10v10"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="bento-card service-card reveal" data-delay="160">
+            <div class="card-top-row">
+              <span class="card-kicker font-mono">SERVICE 03</span>
+              <span class="mono-pill font-mono">FIVERR GIG</span>
+            </div>
+            <div class="studio-icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="service-title font-heading" data-i18n="services.s3Title">AI-Assisted Web &amp; Python Automation</h3>
+            <p class="service-desc" data-i18n="services.s3Desc">
+              Responsive landing pages, REST APIs, and custom automation scripts.
+            </p>
+            <div class="service-meta-strip">
+              <div class="service-meta-cell">
+                <span class="meta-label font-mono" data-i18n="services.metaDeliveryLabel">DELIVERY</span>
+                <span class="meta-val font-mono" data-i18n="services.s3Delivery">3–5 Days</span>
+              </div>
+              <div class="service-meta-cell">
+                <span class="meta-label font-mono" data-i18n="services.metaScopeLabel">SCOPE</span>
+                <span class="meta-val font-mono" data-i18n="services.s3Scope">Clean Source Code</span>
+              </div>
+            </div>
+            <ul class="service-bullets">
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s3b1">High-speed responsive static &amp; web apps</span>
+              </li>
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s3b2">Structured NestJS / REST API backends</span>
+              </li>
+              <li>
+                <svg class="bullet-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="services.s3b3">Custom Python workflow automation tools</span>
+              </li>
+            </ul>
+            <a href="https://www.fiverr.com/dieple24022" data-gig="web-automation" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-full service-cta">
+              <span data-i18n="services.orderCta">Order on Fiverr</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"/>
+                <path d="M7 7h10v10"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+
+        <!-- Compact Freelance Trust Bar -->
+        <div class="services-trust-bar reveal" data-delay="100">
+          <span class="trust-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span data-i18n="services.trust1">100% Original Architecture &amp; Visuals</span>
+          </span>
+          <span class="trust-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span data-i18n="services.trust2">Clear Documentation &amp; Revisions</span>
+          </span>
+          <span class="trust-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span data-i18n="services.trust3">Direct English / Vietnamese Communication</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         06 / CONTACT — DIRECT EMAIL COPY + 2x2 CHANNEL BENTO
+         ===================================================== -->
+    <section id="contact" class="section-block section-contact" data-section-id="contact">
+      <div class="container">
+        <div class="bento-card contact-card reveal">
+          <div class="card-top-row">
+            <span class="card-kicker font-mono" data-i18n="contact.eyebrow">06 / CONTACT</span>
+            <span class="status-badge status-badge-sm">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="contact.response">Fast Response · GMT+7</span>
+            </span>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-intro">
+              <h2 class="section-title font-heading" data-i18n="contact.title">Let's Build Something Structured &amp; Impactful</h2>
+              <p class="contact-lead" data-i18n="contact.lead">
+                Need a normalized database architecture, a scalable web build, or studio-grade AI product visuals? Reach out directly via email or initiate a project on Fiverr.
+              </p>
+
+              <!-- 1-Click Copy Email Box -->
+              <div class="email-copy-box">
+                <div class="email-copy-meta">
+                  <span class="meta-label font-mono" data-i18n="contact.emailLabel">DIRECT EMAIL</span>
+                  <a href="mailto:dle69669@gmail.com" class="email-address font-mono" id="emailAddressText">dle69669@gmail.com</a>
+                </div>
+                <button type="button" class="btn btn-primary btn-copy-email" id="btnCopyEmail" aria-label="Copy email address">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span id="copyEmailLabel" data-i18n="contact.copyBtn">Copy Email</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 2x2 Channel Grid -->
+            <div class="contact-channels-grid">
+              <a href="https://www.fiverr.com/dieple24022" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <span class="channel-kicker font-mono">01 / FREELANCE</span>
+                <span class="channel-name font-heading">Fiverr</span>
+                <span class="channel-val font-mono">fiverr.com/dieple24022</span>
+              </a>
+
+              <a href="https://github.com/diepr33r" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <span class="channel-kicker font-mono">02 / CODE</span>
+                <span class="channel-name font-heading">GitHub</span>
+                <span class="channel-val font-mono">github.com/diepr33r</span>
+              </a>
+
+              <div class="channel-card channel-static channel-emerald">
+                <span class="channel-kicker font-mono">03 / RESPONSE</span>
+                <span class="channel-name font-heading" data-i18n="contact.slaTitle">Availability &amp; SLA</span>
+                <span class="channel-val font-mono" data-i18n="contact.slaVal">Fast Reply · GMT+7 (VN)</span>
+              </div>
+
+              <div class="channel-card channel-static">
+                <span class="channel-kicker font-mono">04 / LOCATION</span>
+                <span class="channel-name font-heading" data-i18n="contact.locTitle">Location</span>
+                <span class="channel-val font-mono" data-i18n="contact.locVal">Ho Chi Minh City, Vietnam</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       MINIMAL SWISS FOOTER
+       ===================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark brand-mark-sm font-heading" aria-hidden="true">DL</span>
+        <span class="footer-copy">© 2026 Diep Le (Lê Quang Điệp) · <span data-i18n="footer.rights">Built with Pure HTML5, CSS3 &amp; JavaScript</span></span>
+      </div>
+      <div class="footer-links font-mono">
+        <a href="#hero" class="footer-link" data-i18n="footer.top">Back to top</a>
+        <a href="https://www.fiverr.com/dieple24022" target="_blank" rel="noopener noreferrer" class="footer-link">Fiverr</a>
+        <a href="https://github.com/diepr33r" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button type="button" class="back-to-top" id="btnBackToTop" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"/>
+      <path d="m5 12 7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- =====================================================
+       PROJECT DETAIL SLIDE-OVER DRAWER (Desktop Right / Mobile Bottom Sheet)
+       ===================================================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="detail-drawer" id="projectDetailDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerProjectTitle" hidden>
+    <div class="drawer-sheet-handle" aria-hidden="true"></div>
+    <div class="drawer-inner">
+      <div class="drawer-header">
+        <span class="card-kicker font-mono" id="drawerProjectSeq">PROJECT 01</span>
+        <button type="button" class="icon-btn drawer-close-btn" id="btnCloseDrawer" aria-label="Close project details">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/>
+            <path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-title-group">
+        <span class="project-cat-tag project-cat-inline font-mono" id="drawerProjectCat">Software &amp; Systems</span>
+        <h3 class="drawer-title font-heading" id="drawerProjectTitle">--</h3>
+      </div>
+
+      <div class="drawer-visual-preview" id="drawerVisualPreview" hidden>
+        <img id="drawerPreviewImg" class="drawer-preview-img" alt="" loading="lazy">
+      </div>
+
+      <p class="drawer-desc" id="drawerProjectDesc">--</p>
+
+      <div class="drawer-metrics-grid" id="drawerMetricsGrid">
+        <!-- Populated by script.js -->
+      </div>
+
+      <div class="drawer-section">
+        <h4 class="drawer-section-title font-mono" data-i18n="drawer.highlightsTitle">KEY ENGINEERING HIGHLIGHTS</h4>
+        <ul class="drawer-highlights-list" id="drawerHighlightsList">
+          <!-- Populated by script.js -->
+        </ul>
+      </div>
+
+      <div class="drawer-section">
+        <h4 class="drawer-section-title font-mono" data-i18n="drawer.stackTitle">VERIFIED TECH STACK</h4>
+        <div class="chip-group" id="drawerTagsList"></div>
+      </div>
+
+      <div class="drawer-actions" id="drawerActionsGroup">
+        <a href="https://www.fiverr.com/dieple24022" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" data-i18n="drawer.ctaFiverr">
+          Request Similar Solution on Fiverr
+        </a>
+        <a href="https://github.com/diepr33r" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full" data-i18n="drawer.ctaSource">
+          View Source on GitHub
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="studio-toast" id="studioToast" role="status" aria-live="polite" hidden>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="studioToastText">Email copied to clipboard</span>
+  </div>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>

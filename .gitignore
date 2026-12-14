@@ -1,0 +1,22 @@
+# OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Local AI workspace notes (keep repo clean for public GitHub Pages)
+PROFILE_CONTEXT.md
+design-system/
