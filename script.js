@@ -31,7 +31,7 @@
   const I18N = {
     en: {
       'a11y.skip': 'Skip to main content',
-      'brand.sub': 'SYSTEMS & AI STUDIO',
+      'brand.sub': 'Systems & AI studio',
 
       'nav.about': 'About',
       'nav.skills': 'Skills',
@@ -41,20 +41,20 @@
       'nav.hire': 'Hire on Fiverr',
 
       'hero.availability': 'Available for Freelance & IT Projects · HCMC, VN',
-      'hero.eyebrow': '01 / OVERVIEW',
-      'hero.headline': 'AI Business Analyst, System Designer & AI-Powered Developer',
-      'hero.tagline': 'Bridging business requirements, structured system architecture, and AI workflows to build scalable web applications, normalized databases, and high-converting commercial product visuals.',
+      'hero.eyebrow': '01 · Overview',
+      'hero.headline': 'AI Business Analyst, System Designer & Developer',
+      'hero.tagline': 'Turning business requirements into structured system architecture, normalized databases, dependable web apps, and commercial product visuals.',
       'hero.ctaFiverr': 'Hire Me on Fiverr',
       'hero.ctaGithub': 'GitHub Profile',
       'hero.ctaProjects': 'View Projects',
-      'hero.metric1Label': 'INSTITUTION',
+      'hero.metric1Label': 'Institution',
       'hero.metric1Val': 'Saigon Univ (2024–2028)',
-      'hero.metric2Label': 'CORE FOCUS',
+      'hero.metric2Label': 'Core focus',
       'hero.metric2Val': 'Systems · Full-Stack · AI',
-      'hero.metric3Label': 'FEATURED WORKS',
-      'hero.metric3Val': '05 Verified Builds',
+      'hero.metric3Label': 'Featured work',
+      'hero.metric3Val': '5 documented builds',
 
-      'bento.kicker': 'CAPABILITY MATRIX // INTERACTIVE',
+      'bento.kicker': 'Capability matrix',
       'bento.analysisShort': 'System & DB',
       'bento.analysisSub': 'ERD · DFD · UML · SQL',
       'bento.fullstackShort': 'Full-Stack & Desktop',
@@ -64,10 +64,10 @@
       'bento.automationShort': 'Automation & Plugins',
       'bento.automationSub': 'Python · Figma Plugin API',
 
-      'about.eyebrow': '02 / ABOUT',
+      'about.eyebrow': '02 · About',
       'about.title': 'About Me',
       'about.subtitle': 'Combining structured software engineering discipline with creative AI production.',
-      'about.bioKicker': 'PROFILE BRIEF',
+      'about.bioKicker': 'Profile brief',
       'about.roleShort': 'AI Business Analyst · System Designer · Developer',
       'about.description': '20-year-old Information Technology student at Saigon University (Cohort 2024–2028), specializing in System Analysis (ERD, DFD, UML, API Contracts), Full-Stack Web Development, and AI-assisted digital production. Experienced in turning complex operational workflows into clean software architectures and polished visual assets for businesses and online stores.',
       'about.note': 'Every business problem starts with clean data modeling, clear API boundaries, and user-ready execution.',
@@ -77,24 +77,24 @@
       'about.hl2Desc': 'Building reliable backend concurrency logic, web dashboards, desktop apps, and Figma developer plugins.',
       'about.hl3Title': 'AI-Powered Commercial Visuals',
       'about.hl3Desc': 'Producing studio-grade e-commerce mockups, lighting composites, and automated creative workflows.',
-      'about.factsKicker': 'FACT SHEET',
+      'about.factsKicker': 'Fact sheet',
       'about.ctaFiverr': 'View Fiverr Profile',
       'about.ctaGithub': 'Explore GitHub Repositories',
 
-      'spec.statusBadge': 'OPEN',
-      'spec.nameLabel': 'FULL NAME',
-      'spec.ageLabel': 'AGE / COHORT',
+      'spec.statusBadge': 'Open',
+      'spec.nameLabel': 'Full name',
+      'spec.ageLabel': 'Age / cohort',
       'spec.ageVal': '20 · Cohort 2024–2028',
-      'spec.uniLabel': 'UNIVERSITY',
+      'spec.uniLabel': 'University',
       'spec.uniVal': 'Saigon University (IT)',
-      'spec.locLabel': 'BASE LOCATION',
+      'spec.locLabel': 'Base location',
       'spec.locVal': 'Ho Chi Minh City, Vietnam',
-      'spec.langLabel': 'WORKING LANGUAGES',
+      'spec.langLabel': 'Working languages',
       'spec.langVal': 'English & Vietnamese',
-      'spec.statusLabel': 'FREELANCE STATUS',
+      'spec.statusLabel': 'Freelance status',
       'spec.statusVal': 'Open on Fiverr',
 
-      'skills.eyebrow': '03 / SKILLS',
+      'skills.eyebrow': '03 · Skills',
       'skills.title': 'Skills & Technologies',
       'skills.subtitle': 'Structured across system analysis, full-stack engineering, and AI-assisted visual production.',
       'skills.cat1Title': 'System Analysis & Database',
@@ -104,7 +104,7 @@
       'skills.cat3Title': 'AI & Visual Creation',
       'skills.cat3Desc': 'Commercial product photography, AI creative automation, and custom Figma UI plugins connecting design to code.',
 
-      'projects.eyebrow': '04 / SELECTED WORK',
+      'projects.eyebrow': '04 · Selected work',
       'projects.title': 'Featured Projects',
       'projects.subtitle': 'Selected system architectures, full-stack builds, desktop tools, and AI visual packs.',
       'projects.filterAll': 'All',
@@ -114,8 +114,8 @@
       'projects.catAI': 'AI & Visuals',
       'projects.inspect': 'Inspect Architecture',
       'projects.featuredBadge': 'Featured Showcase',
-      'projects.beforeLabel': 'BEFORE / RAW',
-      'projects.afterLabel': 'AFTER / AI STUDIO',
+      'projects.beforeLabel': 'Before · Raw',
+      'projects.afterLabel': 'After · Studio',
       'projects.dragHint': 'Drag to compare',
 
       'proj.brewlite.title': 'BrewLite — Cashless Coffee Ordering & Inventory System',
@@ -127,14 +127,14 @@
       'proj.milktea.title': 'Milk Tea Shop System Architecture & Database Modeling',
       'proj.milktea.desc': 'Designed end-to-end system analysis diagrams and a fully normalized relational database schema for point-of-sale and inventory workflows.',
       'proj.aivisuals.title': 'AI Commercial Product Visuals & E-Commerce Mockups',
-      'proj.aivisuals.desc': 'Produced high-converting studio and lifestyle product photography and social media visual packs for consumer audio and retail brands.',
+      'proj.aivisuals.desc': 'Produced studio and lifestyle product photography and social media visual packs for consumer audio and retail brands.',
 
-      'services.eyebrow': '05 / SERVICES',
+      'services.eyebrow': '05 · Services',
       'services.title': 'Freelance Services',
       'services.subtitle': 'Structured deliverables tailored for e-commerce brands, startups, and technical teams via Fiverr.',
       'services.popularBadge': 'Most Popular',
-      'services.metaDeliveryLabel': 'DELIVERY',
-      'services.metaScopeLabel': 'SCOPE',
+      'services.metaDeliveryLabel': 'Delivery',
+      'services.metaScopeLabel': 'Scope',
       'services.s1Title': 'AI Product Visuals & Mockups',
       'services.s1Desc': 'Studio-grade product scenes, background replacement, and ad creatives for e-commerce stores.',
       'services.s1Delivery': '24–48 Hours',
@@ -161,11 +161,11 @@
       'services.trust2': 'Clear Documentation & Revisions',
       'services.trust3': 'Direct English / Vietnamese Communication',
 
-      'contact.eyebrow': '06 / CONTACT',
+      'contact.eyebrow': '06 · Contact',
       'contact.response': 'Fast Response · GMT+7',
       'contact.title': "Let's Build Something Structured & Impactful",
-      'contact.lead': 'Need a normalized database architecture, a scalable web build, or studio-grade AI product visuals? Reach out directly via email or initiate a project on Fiverr.',
-      'contact.emailLabel': 'DIRECT EMAIL',
+      'contact.lead': 'Need a normalized database architecture, a dependable web app, or studio product visuals? Reach out by email or start a project on Fiverr.',
+      'contact.emailLabel': 'Direct email',
       'contact.copyBtn': 'Copy Email',
       'contact.copiedBtn': 'Copied',
       'contact.slaTitle': 'Availability & SLA',
@@ -176,8 +176,8 @@
       'footer.rights': 'Built with Pure HTML5, CSS3 & JavaScript',
       'footer.top': 'Back to top',
 
-      'drawer.highlightsTitle': 'KEY ENGINEERING HIGHLIGHTS',
-      'drawer.stackTitle': 'VERIFIED TECH STACK',
+      'drawer.highlightsTitle': 'Key engineering highlights',
+      'drawer.stackTitle': 'Tech stack',
       'drawer.ctaFiverr': 'Request Similar Solution on Fiverr',
       'drawer.ctaSource': 'View Source on GitHub',
       'drawer.ctaDemo': 'Open Live Demo',
@@ -192,7 +192,7 @@
 
     vi: {
       'a11y.skip': 'Chuyển đến nội dung chính',
-      'brand.sub': 'HỆ THỐNG & AI STUDIO',
+      'brand.sub': 'Hệ thống & AI studio',
 
       'nav.about': 'Giới thiệu',
       'nav.skills': 'Kỹ năng',
@@ -202,20 +202,20 @@
       'nav.hire': 'Thuê trên Fiverr',
 
       'hero.availability': 'Sẵn sàng nhận dự án Freelance & CNTT · TP.HCM',
-      'hero.eyebrow': '01 / TỔNG QUAN',
-      'hero.headline': 'Chuyên viên Phân tích Nghiệp vụ AI, Thiết kế Hệ thống & Lập trình viên AI',
-      'hero.tagline': 'Kết nối yêu cầu nghiệp vụ, kiến trúc hệ thống bài bản và quy trình AI để xây dựng ứng dụng web mở rộng tốt, cơ sở dữ liệu chuẩn hóa và hình ảnh sản phẩm thương mại chuyển đổi cao.',
+      'hero.eyebrow': '01 · Tổng quan',
+      'hero.headline': 'Phân tích Nghiệp vụ AI, Thiết kế Hệ thống & Lập trình viên',
+      'hero.tagline': 'Chuyển hóa yêu cầu nghiệp vụ thành kiến trúc hệ thống bài bản, cơ sở dữ liệu chuẩn hóa, ứng dụng web ổn định và hình ảnh sản phẩm thương mại.',
       'hero.ctaFiverr': 'Thuê tôi trên Fiverr',
       'hero.ctaGithub': 'Hồ sơ GitHub',
       'hero.ctaProjects': 'Xem Dự án',
-      'hero.metric1Label': 'TRƯỜNG ĐẠI HỌC',
+      'hero.metric1Label': 'Trường đại học',
       'hero.metric1Val': 'ĐH Sài Gòn (2024–2028)',
-      'hero.metric2Label': 'TRỌNG TÂM',
+      'hero.metric2Label': 'Trọng tâm',
       'hero.metric2Val': 'Hệ thống · Full-Stack · AI',
-      'hero.metric3Label': 'DỰ ÁN TIÊU BIỂU',
-      'hero.metric3Val': '05 Dự án thực tế',
+      'hero.metric3Label': 'Dự án tiêu biểu',
+      'hero.metric3Val': '5 dự án đã hoàn thiện',
 
-      'bento.kicker': 'MA TRẬN NĂNG LỰC // TƯƠNG TÁC',
+      'bento.kicker': 'Ma trận năng lực',
       'bento.analysisShort': 'Hệ thống & CSDL',
       'bento.analysisSub': 'ERD · DFD · UML · SQL',
       'bento.fullstackShort': 'Full-Stack & Desktop',
@@ -225,10 +225,10 @@
       'bento.automationShort': 'Tự động hóa & Plugin',
       'bento.automationSub': 'Python · Figma Plugin API',
 
-      'about.eyebrow': '02 / GIỚI THIỆU',
+      'about.eyebrow': '02 · Giới thiệu',
       'about.title': 'Về tôi',
       'about.subtitle': 'Kết hợp tư duy kỹ thuật phần mềm bài bản với quy trình sản xuất sáng tạo ứng dụng AI.',
-      'about.bioKicker': 'HỒ SƠ CÁ NHÂN',
+      'about.bioKicker': 'Hồ sơ cá nhân',
       'about.roleShort': 'AI Business Analyst · System Designer · Developer',
       'about.description': 'Sinh viên năm 2 (20 tuổi) ngành Công nghệ Thông tin tại Trường Đại học Sài Gòn (Khóa 2024–2028), chuyên sâu về Phân tích Thiết kế Hệ thống (ERD, DFD, UML, API Contracts), Phát triển Web Full-Stack và sản xuất nội dung số ứng dụng AI. Có kinh nghiệm chuyển hóa quy trình vận hành phức tạp thành kiến trúc phần mềm gọn sạch và bộ hình ảnh thương mại sắc nét cho doanh nghiệp, cửa hàng trực tuyến.',
       'about.note': 'Mọi bài toán kinh doanh hiệu quả đều bắt đầu từ mô hình dữ liệu chuẩn, biên API rõ ràng và sản phẩm thực thi chỉn chu.',
@@ -238,24 +238,24 @@
       'about.hl2Desc': 'Xây dựng logic xử lý đồng thời phía backend, bảng điều khiển web, ứng dụng desktop và plugin Figma tùy chỉnh.',
       'about.hl3Title': 'Hình ảnh Sản phẩm Thương mại bằng AI',
       'about.hl3Desc': 'Sản xuất mockup chuẩn studio, xử lý ánh sáng chân thực và tự động hóa quy trình thiết kế cho TMĐT.',
-      'about.factsKicker': 'THÔNG TIN NHANH',
+      'about.factsKicker': 'Thông tin nhanh',
       'about.ctaFiverr': 'Xem Hồ sơ Fiverr',
       'about.ctaGithub': 'Khám phá Kho mã nguồn GitHub',
 
-      'spec.statusBadge': 'SẴN SÀNG',
-      'spec.nameLabel': 'HỌ VÀ TÊN',
-      'spec.ageLabel': 'TUỔI / NIÊN KHÓA',
+      'spec.statusBadge': 'Sẵn sàng',
+      'spec.nameLabel': 'Họ và tên',
+      'spec.ageLabel': 'Tuổi / niên khóa',
       'spec.ageVal': '20 · Khóa 2024–2028',
-      'spec.uniLabel': 'ĐẠI HỌC',
+      'spec.uniLabel': 'Đại học',
       'spec.uniVal': 'Đại học Sài Gòn (CNTT)',
-      'spec.locLabel': 'ĐỊA ĐIỂM',
+      'spec.locLabel': 'Địa điểm',
       'spec.locVal': 'TP. Hồ Chí Minh, Việt Nam',
-      'spec.langLabel': 'NGÔN NGỮ LÀM VIỆC',
+      'spec.langLabel': 'Ngôn ngữ làm việc',
       'spec.langVal': 'Tiếng Anh & Tiếng Việt',
-      'spec.statusLabel': 'TRẠNG THÁI FREELANCE',
+      'spec.statusLabel': 'Trạng thái freelance',
       'spec.statusVal': 'Đang nhận dự án Fiverr',
 
-      'skills.eyebrow': '03 / KỸ NĂNG',
+      'skills.eyebrow': '03 · Kỹ năng',
       'skills.title': 'Kỹ năng & Công nghệ',
       'skills.subtitle': 'Phân nhóm rõ ràng theo Phân tích Hệ thống, Phát triển Phần mềm và Sáng tạo Hình ảnh AI.',
       'skills.cat1Title': 'Phân tích Hệ thống & Cơ sở dữ liệu',
@@ -265,7 +265,7 @@
       'skills.cat3Title': 'AI & Sáng tạo Hình ảnh',
       'skills.cat3Desc': 'Ảnh sản phẩm thương mại AI, tự động hóa quy trình và phát triển plugin Figma kết nối thiết kế với mã nguồn.',
 
-      'projects.eyebrow': '04 / DỰ ÁN TIÊU BIỂU',
+      'projects.eyebrow': '04 · Dự án tiêu biểu',
       'projects.title': 'Dự án tiêu biểu',
       'projects.subtitle': 'Các dự án kiến trúc hệ thống, ứng dụng web/desktop và bộ hình ảnh sản phẩm thương mại AI.',
       'projects.filterAll': 'Tất cả',
@@ -275,8 +275,8 @@
       'projects.catAI': 'AI & Hình ảnh',
       'projects.inspect': 'Xem Chi tiết Kiến trúc',
       'projects.featuredBadge': 'Trưng bày nổi bật',
-      'projects.beforeLabel': 'TRƯỚC / ẢNH GỐC',
-      'projects.afterLabel': 'SAU / AI STUDIO',
+      'projects.beforeLabel': 'Trước · Ảnh gốc',
+      'projects.afterLabel': 'Sau · Studio',
       'projects.dragHint': 'Kéo để so sánh',
 
       'proj.brewlite.title': 'BrewLite — Hệ thống Đặt cà phê Không tiền mặt & Quản lý Kho',
@@ -288,14 +288,14 @@
       'proj.milktea.title': 'Kiến trúc Hệ thống & Mô hình hóa CSDL Cửa hàng Trà sữa',
       'proj.milktea.desc': 'Thiết kế trọn bộ sơ đồ phân tích hệ thống và lược đồ cơ sở dữ liệu quan hệ chuẩn hóa hoàn chỉnh cho quy trình bán hàng POS và kiểm soát kho.',
       'proj.aivisuals.title': 'Hình ảnh Sản phẩm Thương mại AI & Mockup TMĐT',
-      'proj.aivisuals.desc': 'Sản xuất bộ ảnh sản phẩm chuẩn studio, bối cảnh lifestyle và bộ ấn phẩm mạng xã hội tối ưu chuyển đổi cho các thương hiệu thiết bị âm thanh và bán lẻ.',
+      'proj.aivisuals.desc': 'Sản xuất bộ ảnh sản phẩm chuẩn studio, bối cảnh lifestyle và bộ ấn phẩm mạng xã hội cho các thương hiệu thiết bị âm thanh và bán lẻ.',
 
-      'services.eyebrow': '05 / DỊCH VỤ',
+      'services.eyebrow': '05 · Dịch vụ',
       'services.title': 'Dịch vụ Freelance',
       'services.subtitle': 'Các gói triển khai thực tế dành cho thương hiệu TMĐT, startup và đội ngũ kỹ thuật qua Fiverr.',
       'services.popularBadge': 'Phổ biến nhất',
-      'services.metaDeliveryLabel': 'THỜI GIAN GIAO',
-      'services.metaScopeLabel': 'PHẠM VI',
+      'services.metaDeliveryLabel': 'Thời gian giao',
+      'services.metaScopeLabel': 'Phạm vi',
       'services.s1Title': 'Hình ảnh Sản phẩm AI & Mockup Studio',
       'services.s1Desc': 'Bối cảnh sản phẩm chuẩn studio, thay nền chân thực và bộ creative quảng cáo cho gian hàng TMĐT.',
       'services.s1Delivery': '24–48 Giờ',
@@ -322,11 +322,11 @@
       'services.trust2': 'Tài liệu Rõ ràng & Hỗ trợ Chỉnh sửa',
       'services.trust3': 'Trao đổi Trực tiếp Anh / Việt',
 
-      'contact.eyebrow': '06 / LIÊN HỆ',
+      'contact.eyebrow': '06 · Liên hệ',
       'contact.response': 'Phản hồi nhanh · GMT+7',
       'contact.title': 'Cùng Xây Dựng Hệ Thống Bài Bản & Sắc Nét',
-      'contact.lead': 'Bạn cần thiết kế cơ sở dữ liệu chuẩn hóa, phát triển ứng dụng web hay bộ hình ảnh sản phẩm AI chuẩn studio? Hãy gửi email trực tiếp hoặc kết nối qua Fiverr.',
-      'contact.emailLabel': 'EMAIL TRỰC TIẾP',
+      'contact.lead': 'Bạn cần thiết kế cơ sở dữ liệu chuẩn hóa, phát triển ứng dụng web ổn định hay bộ hình ảnh sản phẩm chuẩn studio? Gửi email trực tiếp hoặc bắt đầu dự án qua Fiverr.',
+      'contact.emailLabel': 'Email trực tiếp',
       'contact.copyBtn': 'Sao chép Email',
       'contact.copiedBtn': 'Đã sao chép',
       'contact.slaTitle': 'Trạng thái & Phản hồi',
@@ -337,8 +337,8 @@
       'footer.rights': 'Xây dựng bằng HTML5, CSS3 & JavaScript thuần',
       'footer.top': 'Lên đầu trang',
 
-      'drawer.highlightsTitle': 'ĐIỂM NHẤN KỸ THUẬT CHÍNH',
-      'drawer.stackTitle': 'CÔNG NGHỆ SỬ DỤNG',
+      'drawer.highlightsTitle': 'Điểm nhấn kỹ thuật chính',
+      'drawer.stackTitle': 'Công nghệ sử dụng',
       'drawer.ctaFiverr': 'Đặt giải pháp tương tự trên Fiverr',
       'drawer.ctaSource': 'Xem Mã nguồn trên GitHub',
       'drawer.ctaDemo': 'Mở Bản Demo Trực tiếp',
@@ -394,13 +394,13 @@
       en: {
         title: 'AI Commercial Product Visuals & Mockups',
         deliverable: '4K Studio & Lifestyle Packs',
-        desc: 'Producing studio-grade product scenes, realistic contact shadows, and high-converting e-commerce ad visuals for online brands.',
+        desc: 'Producing studio-grade product scenes, realistic contact shadows, and e-commerce ad visuals for online brands.',
         cta: 'See AI Visuals Fiverr package'
       },
       vi: {
         title: 'Hình ảnh Sản phẩm Thương mại & Mockup AI',
         deliverable: 'Bộ ảnh Studio & Lifestyle 4K',
-        desc: 'Sản xuất bối cảnh sản phẩm chuẩn studio, đổ bóng tiếp xúc chân thực và ấn phẩm quảng cáo chuyển đổi cao cho sàn TMĐT.',
+        desc: 'Sản xuất bối cảnh sản phẩm chuẩn studio, đổ bóng tiếp xúc chân thực và ấn phẩm quảng cáo cho sàn TMĐT.',
         cta: 'Xem gói dịch vụ ảnh AI trên Fiverr'
       }
     },
@@ -438,7 +438,7 @@
      ======================================================= */
   const PROJECT_DETAILS = {
     brewlite: {
-      seq: 'PROJECT 01',
+      seq: 'Project 01',
       categoryKey: 'projects.catSoftware',
       image: null, // e.g. 'assets/projects/brewlite.jpg'
       repoUrl: 'https://github.com/diepr33r',
@@ -477,7 +477,7 @@
       }
     },
     'javafx-figma': {
-      seq: 'PROJECT 02',
+      seq: 'Project 02',
       categoryKey: 'projects.catSoftware',
       image: null, // e.g. 'assets/projects/javafx-figma.jpg'
       repoUrl: 'https://github.com/diepr33r',
@@ -516,7 +516,7 @@
       }
     },
     'electronics-web': {
-      seq: 'PROJECT 03',
+      seq: 'Project 03',
       categoryKey: 'projects.catSoftware',
       image: null, // e.g. 'assets/projects/electronics-web.jpg'
       repoUrl: 'https://github.com/diepr33r',
@@ -555,7 +555,7 @@
       }
     },
     'milktea-db': {
-      seq: 'PROJECT 04',
+      seq: 'Project 04',
       categoryKey: 'projects.catSoftware',
       image: null, // e.g. 'assets/projects/milktea-db.jpg'
       repoUrl: 'https://github.com/diepr33r',
@@ -594,7 +594,7 @@
       }
     },
     'ai-visuals': {
-      seq: 'PROJECT 05',
+      seq: 'Project 05',
       categoryKey: 'projects.catAI',
       image: null, // e.g. 'assets/projects/ai-after.jpg'
       repoUrl: 'https://github.com/diepr33r',
@@ -603,7 +603,7 @@
       stack: ['AI Image Generation', 'Studio Lighting Compositing', 'Prompt Engineering'],
       en: {
         title: 'AI Commercial Product Visuals & E-Commerce Mockups',
-        desc: 'Produced high-converting studio and lifestyle product photography and social media visual packs for consumer audio and retail brands.',
+        desc: 'Produced studio and lifestyle product photography and social media visual packs for consumer audio and retail brands.',
         metrics: [
           { label: 'OUTPUT GRADE', val: 'Commercial Studio' },
           { label: 'PIPELINE', val: 'AI + Compositing' },
